@@ -1,6 +1,6 @@
 /*	Rechnungsposition
 	
-	Version 1.1, Stand 10.06.2026
+	Version 1.2, Stand 26.11.2026
 	Bitte immer das aktuelle Template verwenden:
 	https://github.com/fmgarage/fx-invoices/blob/main/templates/line_base.fmfn
 
@@ -41,10 +41,10 @@ Let(
 		// BT-149: Artikel-Preiseinheit, z.B. 100 für Preise pro 100 Stück
 		baseQuantity = 1;
 
-		// BT-119*: Mehrwertsteuersatz in Prozent, z.B. 19 oder 7
+		// BT-152*: Mehrwertsteuersatz in Prozent, z.B. 19 oder 7
 		taxRate = 19;
 
-		// BT-118: Steuerschlüssel, z.B. 'S' für Standardsteuersatz (default), 'S' für ermäßigter Steuersatz, 'O' für steuerfrei
+		// BT-151: Steuerschlüssel, z.B. 'S' für Standardsteuersatz (default), 'S' für ermäßigter Steuersatz, 'O' für steuerfrei
 		// https://www.invoice-converter.com/en/resources/xrechnung/bt-118-vat-category-code
 		// S, O, Z, AE, K, G, L, M
 		taxCategory = "";

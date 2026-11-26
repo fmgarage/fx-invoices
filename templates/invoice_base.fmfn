@@ -2,7 +2,7 @@
 	Angaben zur Identität des Verkäufers
 	Angaben zur Identität des Käufers
 
-	Version 1.1, Stand 10.06.2026
+	Version 1.2, Stand 26.11.2026
 	Bitte immer das aktuelle Template verwenden:
 	https://github.com/fmgarage/fx-invoices/blob/main/templates/invoice_base.fmfn
 
@@ -214,6 +214,7 @@ Let(
 		[ "buyerName"; buyerName; JSONString ];
 		[ "buyerContact"; buyerContact; JSONString ];
 		[ "buyerVatId"; buyerVatId; JSONString ];
+		[ "buyerEndpointId"; buyerEndpointId; JSONString ];
 		[ "buyerStreet"; buyerStreet; JSONString ];
 		[ "buyerPostCode"; buyerPostCode; JSONString ];
 		[ "buyerCity"; buyerCity; JSONString ];
