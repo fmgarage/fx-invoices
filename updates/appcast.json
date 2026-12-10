@@ -1,7 +1,11 @@
 {
 	"bundleEncID" : 1,
 	"bundleUrl" : "https://raw.githubusercontent.com/fmgarage/fx-invoices/refs/heads/main/updates/bundle.txt",
+<<<<<<< HEAD
 	"latest" : 1001002,
+=======
+	"latest" : 1001000,
+>>>>>>> parent of 2ae0b92 (appcast + bundle v1.1.1)
 	"product" : "fx-invoice",
 	"releases" : [],
 	"version" : 2
