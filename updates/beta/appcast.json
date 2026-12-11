@@ -1,9 +1,8 @@
 {
 	"bundleEncID" : 1,
-	"bundleUrl" : "./bundle.txt",
-	"latest" : 1002001,
+	"bundleUrl" : "",
+	"latest" : 1001002,
 	"product" : "fx-invoice",
 	"releases" : [],
-	"version" : 3
+	"version" : 2
 }
-
