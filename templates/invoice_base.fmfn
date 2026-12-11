@@ -99,7 +99,7 @@ Let(
 		// BT-38*: Postleitzahl, z.B. "10115"
 		sellerPostCode = "(sellerPostCode)";
 
-		// BT-39*: Land, z.B. "DE" (Codeliste ISO 3166-1 alpha-2)
+		// BT-40*: Land, z.B. "DE" (Codeliste ISO 3166-1 alpha-2)
 		sellerCountryCode = "(sellerCountryCode)";
 
 		// BT-41*: Ansprechpartner, z.B. "Max Mustermann"
