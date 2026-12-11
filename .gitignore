@@ -2,6 +2,6 @@
 !.gitignore
 !.github/
 *.fmp12
+*.log
 bundle.json
 node_modules/
-Wiederherst.log
