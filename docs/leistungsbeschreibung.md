@@ -38,8 +38,7 @@ Die Software ist für den Einsatz in **FileMaker Pro** (ab Version 21/2024) und 
 
 Der Lizenznehmer erhält ein einfaches, nicht übertragbares Nutzungsrecht an der Software im Umfang des erworbenen Lizenztyps. Der Lizenztyp bestimmt:
 
-- die Anzahl der Rechnungssteller (Mandanten), für die Rechnungen erzeugt werden dürfen,
-- ggf. die maximale Anzahl der Rechnungserzeugungen pro Kalendermonat.
+- die Anzahl der Rechnungssteller (Mandanten), für die Rechnungen erzeugt werden dürfen
 
 Als Rechnungssteller gilt jede rechtlich eigenständige Einheit, identifiziert über ihre Umsatzsteuer-Identifikationsnummer bzw. Steuernummer. Die Standardlizenz berechtigt zur Nutzung für bis zu drei Rechnungssteller. Für eine höhere Anzahl ist eine erweiterte Lizenz erforderlich.
 
