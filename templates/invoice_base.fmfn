@@ -2,7 +2,7 @@
 	Angaben zur Identität des Verkäufers
 	Angaben zur Identität des Käufers
 
-	Version 1.2, Stand 26.11.2026
+	Version 1.3, Stand 18.12.2026
 	Bitte immer das aktuelle Template verwenden:
 	https://github.com/fmgarage/fx-invoices/blob/main/templates/invoice_base.fmfn
 
@@ -135,6 +135,12 @@ Let(
 		// BT-56: Ansprechpartner, z.B. "Erika Mustermann"
 		buyerContact = "";
 
+		// BT-57: Telefonnummer, z.B. "+49 30 12345678"
+		buyerPhone = "";
+
+		// BT-58: E-Mail-Adresse, z.B. "rechnung@beispiel.de"
+		buyerEmail = "";
+
 		// BT-48: Umsatzsteuer-Identifikationsnummer, z.B. "DE987654321"
 		// * nur in XRechnung. Optional in Factur-X/ZUGFeRD. 
 		buyerVatId = "";
@@ -170,8 +176,8 @@ Let(
 		// BT-81*: Code für die Zahlungsweise, z.B. "58" für Überweisung
 		paymentMeansCode = "58"; 
 
-		// BT-83: Zahlungsreferenz, z.B. "Rechnung INV-2026-0001"
-		paymentReference = "(paymentReference)";
+		// BT-83: Zahlungsreferenz, z.B. "Rechnung INV-2026-0001". Wenn leer, wird die Rechnungsnummer (BT-1) verwendet
+		paymentReference = "";
 
 
 
@@ -213,6 +219,8 @@ Let(
 		[ "buyerReference"; buyerReference; JSONString ];
 		[ "buyerName"; buyerName; JSONString ];
 		[ "buyerContact"; buyerContact; JSONString ];
+		[ "buyerPhone"; buyerPhone; JSONString ];
+		[ "buyerEmail"; buyerEmail; JSONString ];
 		[ "buyerVatId"; buyerVatId; JSONString ];
 		[ "buyerEndpointId"; buyerEndpointId; JSONString ];
 		[ "buyerStreet"; buyerStreet; JSONString ];

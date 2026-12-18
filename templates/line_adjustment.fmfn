@@ -1,5 +1,5 @@
 /*	Nachlässe und Zuschläge auf Positionsebene (BG-27, BG-28)
-	Version 1.2, Stand 24.06.2026
+	Version 1.3, Stand 18.12.2026
 	Bitte immer das aktuelle Template verwenden:
 	https://github.com/fmgarage/fx-invoices/blob/main/templates/line_adjustment.fmfn
 	
@@ -54,7 +54,7 @@ Let(
 		[ path & "isCharge"; isCharge; JSONBoolean ];
 		[ path & "amount"; amount; Case( IsEmpty( amount ); JSONNull; JSONNumber ) ];
 		[ path & "baseAmount"; baseAmount; Case( IsEmpty( baseAmount ); JSONNull; JSONNumber ) ];
-		[ path & "percent"; percent; JSONNumber ];
+		[ path & "percent"; percent; Case( IsEmpty( percent ); JSONNull; JSONNumber ) ];
 		[ path & "reason"; reason; JSONString ];
 		[ path & "reasonCode"; reasonCode; JSONString ]
 	)
